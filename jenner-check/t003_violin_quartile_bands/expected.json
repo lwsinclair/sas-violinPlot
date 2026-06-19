@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-18T23:47:56.488086+00:00",
+  "_captured_run_id": "r_019edd2203757f43833fd3cd253d154f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Table inputDataStatistics created",
+    "PROC FREQ",
+    "Output dataset statistics has 3 observations"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

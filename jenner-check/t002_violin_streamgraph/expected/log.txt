@@ -1,0 +1,44 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA kdeStack
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote kdeStack (15 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable MINVALUE = 10
+NOTE: Macro variable MAXVALUE = 50
+NOTE: PROC SQL statement used.
+NOTE: DATA kdeStack
+
+
+NOTE: Read 15 rows from kdeStack.
+NOTE: Wrote kdeStack (15 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=kdeStack
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 15 rows from kdeStack.
+NOTE: Wrote kdeStack (15 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA streamGraph
+
+
+NOTE: Read 15 rows from kdeStack.
+NOTE: Wrote streamGraph (15 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Stacked density bands for the stream graph.
+NOTE: PROC PRINT data=streamGraph
+
+NOTE: PROC PRINT completed: 15 observations printed, 5 variables

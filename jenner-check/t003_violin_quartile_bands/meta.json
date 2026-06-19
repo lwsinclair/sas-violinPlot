@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_violin_quartile_bands",
+  "source_file": "src/violinPlot.sas",
+  "source_blob_sha": "a7d6797dd1e07f990ead45bdb8b3a5e3757aea9a",
+  "source_commit": "1d1efe93b308f44cd0f29d73e52db1a47ce4bbb1",
+  "tier": "real_data",
+  "notes": "violinPlot macro's quartile-assignment PROC SQL: CASE classifies each Horsepower into 25/50/75/100+100*groupVar density quartiles per group, joined on a sequential groupVar; on SASHELP.CARS (4/6/8-cyl)."
+}

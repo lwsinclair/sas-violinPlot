@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-18T23:46:34.211029Z",
+  "_captured_run_id": "r_019edd20caed79a19012de0412186302",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "PROC KDE",
+    "Output dataset statistics has 3 observations",
+    "PROC PRINT completed: 3 observations printed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

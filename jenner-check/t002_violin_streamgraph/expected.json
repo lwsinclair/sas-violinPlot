@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-18T23:47:15.241990+00:00",
+  "_captured_run_id": "r_019edd21643e73928dbec5ac4d384603",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "DATA streamGraph",
+    "Wrote streamGraph (15 rows",
+    "PROC PRINT completed: 15 observations printed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

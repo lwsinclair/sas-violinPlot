@@ -1,0 +1,22 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: PROC SORT data=sashelp.cars
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 12 rows from sashelp.cars.
+NOTE: Wrote inputData (12 rows, 15 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC KDE data=inputData
+
+NOTE: PROC MEANS
+NOTE: Output dataset statistics has 3 observations and 7 variables.
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to Quartile statistics per cylinder group (box-and-whisker inputs).
+NOTE: PROC PRINT data=statistics
+
+NOTE: PROC PRINT completed: 3 observations printed, 5 variables
+NOTE: Option TITLE changed to Kernel density estimate grid (violin curve) -- summary.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

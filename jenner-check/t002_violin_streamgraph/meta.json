@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_violin_streamgraph",
+  "source_file": "test/runViolinPlot.sas",
+  "source_blob_sha": "6ef70cb2b8073e3418d400c9d1ad43b04d7c9f90",
+  "source_commit": "1d1efe93b308f44cd0f29d73e52db1a47ce4bbb1",
+  "tier": "real_data",
+  "notes": "Stream-graph DATA step (select/when, retain density1-density3, call missing at min/max, cumulative lower/upper bands) from test/runViolinPlot.sas. autoexec.sas supplies a small kdeStack density grid in PROC KDE's (groupVar,value,density) shape."
+}

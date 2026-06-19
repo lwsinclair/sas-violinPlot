@@ -1,0 +1,30 @@
+  Variable: Maximum horsepower
+
+
+                    The KDE Procedure
+
+          Kernel Density Estimate for Horsepower
+
+          Bandwidth: 33.331391
+          Number of Observations: 12
+
+
+                            Quartile statistics per cylinder group (box-and-whisker inputs)                             
+
+
+Cylinders            Mean  First Quartile  Median  Third Quartile
+---------  --------------  --------------  ------  --------------
+        4             154             130   148.5             190
+        6  239.6666666667             184     265             270
+        8             325             325     325             325
+
+                                 Kernel density estimate grid (violin curve) -- summary                                 
+
+                                                  The MEANS Procedure
+
+ Variable         N     Minimum     Maximum           Mean
+ ---------------------------------------------------------
+ VALUE          100     15.0058    116.4779        65.7419
+ DENSITY        100      0.0000      0.0047         0.0014
+ ---------------------------------------------------------
+
